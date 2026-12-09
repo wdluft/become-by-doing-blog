@@ -5,25 +5,23 @@
   "version": "0.1.0",
   "author": "Kyle Mathews <mathews.kyle@gmail.com>",
   "dependencies": {
-    "babel-plugin-styled-components": "^1.10.7",
-    "fontsource-rubik": "^3.1.6",
-    "gatsby": "^2.19.7",
-    "gatsby-image": "^2.2.39",
-    "gatsby-plugin-manifest": "^2.2.39",
-    "gatsby-plugin-offline": "^3.0.32",
-    "gatsby-plugin-react-helmet": "^3.1.21",
-    "gatsby-plugin-sharp": "^2.4.3",
-    "gatsby-plugin-styled-components": "^3.1.19",
-    "gatsby-remark-prismjs": "^3.3.32",
-    "gatsby-source-filesystem": "^2.1.46",
-    "gatsby-transformer-remark": "^2.8.38",
-    "gatsby-transformer-sharp": "^2.3.13",
-    "prismjs": "^1.19.0",
-    "prop-types": "^15.7.2",
-    "react": "^16.12.0",
-    "react-dom": "^16.12.0",
-    "react-helmet": "^5.2.1",
-    "styled-components": "^5.0.1"
+    "babel-plugin-styled-components": "^2.1.4",
+    "gatsby": "^5.16.1",
+    "gatsby-plugin-image": "^3.16.0",
+    "gatsby-plugin-manifest": "^5.16.0",
+    "gatsby-plugin-react-helmet": "^6.16.0",
+    "gatsby-plugin-sharp": "^5.16.0",
+    "gatsby-plugin-styled-components": "^6.16.0",
+    "gatsby-remark-prismjs": "^7.16.0",
+    "gatsby-source-filesystem": "^5.16.0",
+    "gatsby-transformer-remark": "^6.16.0",
+    "gatsby-transformer-sharp": "^5.16.0",
+    "prismjs": "^1.30.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-helmet": "^6.1.0",
+    "styled-components": "^5.3.11"
   },
   "devDependencies": {
     "babel-eslint": "^9.0.0",
@@ -65,5 +63,21 @@
     "extends": [
       "wesbos"
     ]
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "overrides": {
+    "lodash@^4": "^4.18.1",
+    "ws@^8": "^8.23.1",
+    "path-to-regexp@^0.1": "^0.1.13",
+    "serialize-javascript": "^7.1.5",
+    "tmp": "^0.2.7",
+    "cookie@<0.7": "^0.7.2",
+    "uuid": "^11.1.1",
+    "immutable@^3": "^3.8.4",
+    "sharp": "^0.35.6",
+    "webpack": "~5.110.3",
+    "flatted": "^3.4.2"
   }
 }

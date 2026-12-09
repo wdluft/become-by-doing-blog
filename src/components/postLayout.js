@@ -69,7 +69,7 @@ export const query = graphql`
         slug
       }
     }
-    site(siteMetadata: {}) {
+    site {
       siteMetadata {
         siteUrl
       }

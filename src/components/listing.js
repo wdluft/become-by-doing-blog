@@ -4,7 +4,7 @@ import { ListingWrapper } from './elements/listingStyles';
 
 const ListingQuery = graphql`
   query BlogPostListing {
-    allMarkdownRemark(sort: { fields: [frontmatter___date], order: DESC }) {
+    allMarkdownRemark(sort: { frontmatter: { date: DESC } }) {
       edges {
         node {
           excerpt
